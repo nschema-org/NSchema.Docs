@@ -6,7 +6,7 @@ sidebar:
 ---
 
 Remove a plugin package from the shared cache (`~/.nschema/plugins`), naming it by package id. Give a version to remove
-just that one; omit it to remove **every** cached version of the package.
+just that one; omit it to remove **every** cached version of the package. All framework versions are removed.
 
 ```sh
 nschema plugin cache remove NSchema.Postgres 5.0.0   # one version

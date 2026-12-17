@@ -41,7 +41,7 @@ them. A change to engine behavior usually means a change in `NSchema.Core` first
 Each repository's `README.md` describe how to build and test that specific package. A few conventions 
 hold across all of them:
 
-- **.NET 10.0** All projects target `net10.0`**, with warnings treated as errors.
+- **.NET 10 and 11.** The packages target `net10.0` and `net11.0`, with warnings treated as errors.
 - **Central package management.** Dependency versions live in each repo's `Directory.Packages.props`.
 - **Shouldly.** Used for assertions.
 - **NSubstitute.** Used for mocks.

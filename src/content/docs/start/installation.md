@@ -9,7 +9,7 @@ NSchema is deployed as a **[.NET tool](https://learn.microsoft.com/en-us/dotnet/
 
 ## Prerequisites
 
-- **.NET SDK 10.0 or later.** The tool targets `net10.0`. Check with `dotnet --version`; install from [dotnet.microsoft.com](https://dotnet.microsoft.com/download) if needed.
+- **.NET SDK 10.0 or later.** The tool targets .NET 10 and 11. Check with `dotnet --version`; install from [dotnet.microsoft.com](https://dotnet.microsoft.com/download) if needed.
 - **A database.** This tool is for managing database schemas after all. See [Databases](/databases/) for supported databases.
 
 ## Install

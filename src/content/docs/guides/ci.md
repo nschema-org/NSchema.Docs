@@ -43,6 +43,7 @@ pinned in `nschema.lock`. In CI that means:
 
 - **Check `nschema.lock` in.** It's what makes `nschema init` resolve consistently between runs.
 - The agent needs the .NET SDK and network access to your NuGet feed (the restore shells out to `dotnet`).
+- That SDK must support the .NET version `nschema` runs as. The restore ignores your repository's `global.json`.
 - Run `nschema init` up front to fail fast, then pass `--no-init` to later commands to skip the restore.
 
 ## Gate a pull request on changes
