@@ -32,5 +32,5 @@ shown as **not restored** is fetched on its next use, or up front with [`init`](
 - **`--json`** — emit the list as a structured array instead of a table, for scripting:
 
   ```json
-  [{ "role": "database", "label": "postgres", "packageId": "NSchema.Postgres", "version": "5.0.0", "restored": true, "cachePath": "/home/you/.nschema/plugins/NSchema.Postgres/5.0.0" }]
+  [{ "role": "database", "label": "postgres", "packageId": "NSchema.Postgres", "version": "5.0.0", "restored": true, "cachePath": "/home/you/.nschema/plugins/NSchema.Postgres/5.0.0/net11.0" }]
   ```

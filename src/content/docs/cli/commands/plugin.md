@@ -19,4 +19,5 @@ cached, and reclaim space.
 - **[`plugin cache`](/cli/commands/plugin-cache/)** — inspect and remove entries in the shared plugin cache.
 
 The cache lives at `~/.nschema/plugins` and is **shared across every project** on the machine, so it is managed
-machine-wide (by package and version) rather than per-project.
+machine-wide (by package and version) rather than per-project. A version is restored separately for each .NET version
+`nschema` runs as, so a .NET 10 and a .NET 11 install each have their own copies.
